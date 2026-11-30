@@ -42,12 +42,12 @@ Total: **29,282** lines of code across **232** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 4 | 0 | 0 | 5 |
-| last60d | 2026-09-30 | 0 | 1 | 5 | 0 | 0 | 27 |
-| 90d | 2026-08-31 | 0 | 4 | 5 | 0 | 0 | 38 |
-| last180d | 2026-06-02 | 0 | 7 | 5 | 1 | 3 | 81 |
-| 360d | 2025-12-04 | 0 | 11 | 7 | 6 | 5 | 151 |
-| last720d | 2024-12-09 | 0 | 32 | 10 | 21 | 16 | 380 |
+| 30d | 2026-10-31 | 0 | 1 | 4 | 0 | 0 | 5 |
+| last60d | 2026-10-01 | 0 | 1 | 5 | 0 | 0 | 10 |
+| 90d | 2026-09-01 | 0 | 4 | 5 | 0 | 0 | 30 |
+| last180d | 2026-06-03 | 0 | 7 | 5 | 1 | 3 | 81 |
+| 360d | 2025-12-05 | 0 | 11 | 7 | 6 | 5 | 151 |
+| last720d | 2024-12-10 | 0 | 32 | 10 | 21 | 16 | 379 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for zypper lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:35:39Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:23:26Z._
