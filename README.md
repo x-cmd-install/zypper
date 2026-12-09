@@ -14,7 +14,7 @@ x install zypper
 
 ## Code insight
 
-Total: **29,282** lines of code across **232** files in the top 5 languages.
+Total: **29,286** lines of code across **232** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **29,282** lines of code across **232** files in the top 5 languages.
 | CHeader | 6,448 | 2,388 | 1,840 | 117 |
 | CMake | 709 | 95 | 128 | 12 |
 | Bash | 228 | 17 | 30 | 2 |
-| Sh | 223 | 16 | 27 | 4 |
+| Sh | 227 | 17 | 29 | 4 |
 
 ## Source
 
@@ -36,33 +36,18 @@ Total: **29,282** lines of code across **232** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 255 · **Open PRs**: 25 · **Closed issues**: 203 · **Open issues**: 120 · **Commits**: 7369
+- **Releases**: 0 · **Merged PRs**: 255 · **Open PRs**: 25 · **Closed issues**: 203 · **Open issues**: 120 · **Commits**: 7377
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 1 | 4 | 0 | 0 | 4 |
-| last60d | 2026-10-09 | 0 | 1 | 6 | 0 | 0 | 10 |
-| 90d | 2026-09-09 | 0 | 2 | 6 | 0 | 0 | 28 |
-| last180d | 2026-06-11 | 0 | 7 | 6 | 1 | 2 | 68 |
-| 360d | 2025-12-13 | 0 | 11 | 8 | 6 | 5 | 151 |
-| last720d | 2024-12-18 | 0 | 32 | 11 | 19 | 16 | 379 |
-
-## Distribution status
-
-Reported by **76** distros on [repology.org](https://repology.org/project/zypper). **7** are ✅ on the latest upstream release, **42** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.14.101` | ⚠️ outdated |
-| Debian 14 | `1.14.101` | ⚠️ outdated |
-| Debian 13 | `1.14.89` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.14.94` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.14.68` | ⚠️ outdated |
-| Arch | `1.14.102` | ✅ latest |
-| Fedora rawhide | `1.14.94` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.14.102` | ✅ latest |
+| 30d | 2026-11-09 | 0 | 1 | 4 | 0 | 0 | 12 |
+| last60d | 2026-10-10 | 0 | 1 | 6 | 0 | 0 | 18 |
+| 90d | 2026-09-10 | 0 | 2 | 6 | 0 | 0 | 36 |
+| last180d | 2026-06-12 | 0 | 6 | 6 | 1 | 2 | 76 |
+| 360d | 2025-12-14 | 0 | 11 | 8 | 6 | 5 | 159 |
+| last720d | 2024-12-19 | 0 | 32 | 11 | 19 | 16 | 387 |
 
 ## Improve this data
 
@@ -73,4 +58,4 @@ Install metadata for zypper lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:05:37Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:47:51Z._
