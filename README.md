@@ -32,7 +32,7 @@ Total: **29,286** lines of code across **232** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 497 · **Forks**: 143 · **Open issues**: 323 · **Contributors**: 191
+- **Stars**: 498 · **Forks**: 143 · **Open issues**: 323 · **Contributors**: 191
 
 ## Totals (cumulative)
 
@@ -42,12 +42,27 @@ Total: **29,286** lines of code across **232** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 1 | 3 | 0 | 0 | 14 |
-| last60d | 2026-10-21 | 0 | 1 | 6 | 0 | 0 | 20 |
-| 90d | 2026-09-21 | 0 | 2 | 6 | 0 | 0 | 38 |
-| last180d | 2026-06-23 | 0 | 6 | 6 | 1 | 1 | 75 |
-| 360d | 2025-12-25 | 0 | 11 | 8 | 6 | 5 | 162 |
-| last720d | 2024-12-30 | 0 | 31 | 11 | 18 | 15 | 390 |
+| 30d | 2026-11-21 | 0 | 1 | 3 | 0 | 0 | 12 |
+| last60d | 2026-10-22 | 0 | 1 | 6 | 0 | 0 | 16 |
+| 90d | 2026-09-22 | 0 | 2 | 6 | 0 | 0 | 38 |
+| last180d | 2026-06-24 | 0 | 6 | 6 | 1 | 1 | 66 |
+| 360d | 2025-12-26 | 0 | 11 | 8 | 6 | 5 | 162 |
+| last720d | 2024-12-31 | 0 | 31 | 11 | 18 | 15 | 390 |
+
+## Distribution status
+
+Reported by **76** distros on [repology.org](https://repology.org/project/zypper). **1** are ✅ on the latest upstream release, **48** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.14.101` | ⚠️ outdated |
+| Debian 14 | `1.14.101` | ⚠️ outdated |
+| Debian 13 | `1.14.89` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.14.94` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.14.68` | ⚠️ outdated |
+| Arch | `1.14.102` | ⚠️ outdated |
+| Fedora rawhide | `1.14.94` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.14.102` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -58,4 +73,4 @@ Install metadata for zypper lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:10:13Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:46:54Z._
