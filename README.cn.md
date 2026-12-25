@@ -32,7 +32,7 @@ x install zypper
 
 ## 流行度
 
-- **Star**: 498 · **Fork**: 143 · **开放 issue**: 323 · **贡献者**: 192
+- **Star**: 499 · **Fork**: 143 · **开放 issue**: 323 · **贡献者**: 192
 
 ## 累计统计
 
@@ -42,12 +42,27 @@ x install zypper
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 1 | 2 | 0 | 0 | 13 |
-| last60d | 2026-10-25 | 0 | 1 | 6 | 0 | 0 | 17 |
-| 90d | 2026-09-25 | 0 | 2 | 6 | 0 | 0 | 39 |
-| last180d | 2026-06-27 | 0 | 5 | 6 | 1 | 1 | 67 |
-| 360d | 2025-12-29 | 0 | 11 | 8 | 6 | 5 | 163 |
-| last720d | 2025-01-03 | 0 | 31 | 11 | 18 | 15 | 391 |
+| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 0 | 13 |
+| last60d | 2026-10-26 | 0 | 1 | 6 | 0 | 0 | 17 |
+| 90d | 2026-09-26 | 0 | 2 | 6 | 0 | 0 | 39 |
+| last180d | 2026-06-28 | 0 | 5 | 6 | 1 | 1 | 67 |
+| 360d | 2025-12-30 | 0 | 11 | 8 | 6 | 5 | 163 |
+| last720d | 2025-01-04 | 0 | 31 | 11 | 18 | 15 | 391 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/zypper) 上共有 **76** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**42** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.14.101` | ⚠️ outdated |
+| Debian 14 | `1.14.101` | ⚠️ outdated |
+| Debian 13 | `1.14.89` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.14.94` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.14.68` | ⚠️ outdated |
+| Arch | `1.14.102` | ✅ latest |
+| Fedora rawhide | `1.14.94` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.14.103` | untrusted |
 
 ## 改进这些数据
 
@@ -58,4 +73,4 @@ zypper 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:15:09Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:13:16Z._
