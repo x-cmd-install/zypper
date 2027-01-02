@@ -42,27 +42,12 @@ x install zypper
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 1 | 4 | 0 | 0 | 0 |
-| 90d | 2026-10-03 | 0 | 1 | 6 | 0 | 0 | 0 |
-| last180d | 2026-07-05 | 0 | 5 | 6 | 1 | 1 | 0 |
-| 360d | 2026-01-06 | 0 | 11 | 8 | 6 | 5 | 0 |
-| last720d | 2025-01-11 | 0 | 29 | 11 | 18 | 15 | 383 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/zypper) 上共有 **76** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**42** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.14.101` | ⚠️ outdated |
-| Debian 14 | `1.14.101` | ⚠️ outdated |
-| Debian 13 | `1.14.89` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.14.94` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.14.68` | ⚠️ outdated |
-| Arch | `1.14.102` | ✅ latest |
-| Fedora rawhide | `1.14.94` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.14.103` | untrusted |
+| 30d | 2026-12-03 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 1 | 4 | 0 | 0 | 0 |
+| 90d | 2026-10-04 | 0 | 1 | 6 | 0 | 0 | 0 |
+| last180d | 2026-07-06 | 0 | 5 | 6 | 1 | 1 | 0 |
+| 360d | 2026-01-07 | 0 | 11 | 8 | 5 | 4 | 0 |
+| last720d | 2025-01-12 | 0 | 29 | 11 | 18 | 15 | 383 |
 
 ## 改进这些数据
 
@@ -73,4 +58,4 @@ zypper 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:02:32Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:33:01Z._
